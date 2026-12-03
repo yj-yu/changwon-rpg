@@ -90,5 +90,147 @@
    "t": "공대 건물은 밤늦게까지 불이 켜져 있어요. 기계 소리도 가끔 들려요.",
    "en": "The engineering buildings stay lit late. Sometimes you hear machines running."
   }
+ ],
+ "seasons": [
+  {
+   "id": "start",
+   "months": [
+    3
+   ],
+   "icon": "🎒",
+   "t": "새 학기 시작",
+   "en": "New semester",
+   "hint": "봉림관에서 새내기 안내 받기",
+   "hintEn": "Get freshman info at Bongnim Hall",
+   "rx": "봉림관",
+   "xp": 50,
+   "say": "올해는 남해, 거창 캠퍼스도 생겨서 새내기 오리엔테이션이 더 북적였대요.",
+   "sayEn": "This year the Namhae and Geochang campuses joined too, so orientation was extra busy."
+  },
+  {
+   "id": "mid",
+   "months": [
+    4,
+    10
+   ],
+   "icon": "📝",
+   "t": "중간고사",
+   "en": "Midterms",
+   "hint": "중앙도서관에서 자리 맡기",
+   "hintEn": "Claim a seat at the Central Library",
+   "rx": "중앙도서관",
+   "xp": 60,
+   "say": "중간고사 주간엔 도서관 1층 박물관만 유난히 조용해요.",
+   "sayEn": "During midterms only the museum on the library's first floor stays calm."
+  },
+  {
+   "id": "fest",
+   "months": [
+    5
+   ],
+   "icon": "🎉",
+   "t": "축제 주간",
+   "en": "Festival week",
+   "hint": "사림관 앞 무대 구경 가기",
+   "hintEn": "Go see the stage by Sarim Hall",
+   "rx": "사림관",
+   "xp": 60,
+   "say": "축제 주간에는 정병산에 부딪힌 노랫소리가 한 번 더 들려요.",
+   "sayEn": "During festival week the songs bounce off Jeongbyeongsan and come back again."
+  },
+  {
+   "id": "final",
+   "months": [
+    6,
+    12
+   ],
+   "icon": "📚",
+   "t": "기말고사",
+   "en": "Finals",
+   "hint": "공대 건물 빈 강의실에서 정리",
+   "hintEn": "Review in an empty engineering classroom",
+   "rx": "공대 [1-5]호관",
+   "xp": 60,
+   "say": "기말 끝나면 창원중앙역에서 바로 기차 타고 집에 가요.",
+   "sayEn": "After finals I go straight to Changwon Jungang Station and take the train home."
+  },
+  {
+   "id": "summer",
+   "months": [
+    7,
+    8
+   ],
+   "icon": "☀️",
+   "t": "여름방학",
+   "en": "Summer break",
+   "hint": "조용한 생활관 한 바퀴",
+   "hintEn": "Take a lap around the quiet dorms",
+   "kind": "dorm",
+   "xp": 50,
+   "say": "방학에 생활관에 남으면 매미 소리가 룸메이트예요.",
+   "sayEn": "Stay in the dorm over break and the cicadas become your roommate."
+  },
+  {
+   "id": "sem2",
+   "months": [
+    9
+   ],
+   "icon": "🗓️",
+   "t": "2학기 개강",
+   "en": "Fall semester begins",
+   "hint": "대학본부에 들러 서류 확인",
+   "hintEn": "Check paperwork at the administration building",
+   "rx": "대학본부",
+   "xp": 50,
+   "say": "2학기 수강 정정 끝나면 그제야 가을이 온 게 느껴져요.",
+   "sayEn": "Only after fall add and drop does it feel like autumn."
+  },
+  {
+   "id": "autumn",
+   "months": [
+    11
+   ],
+   "icon": "🍁",
+   "t": "정병산 단풍",
+   "en": "Jeongbyeongsan foliage",
+   "hint": "체육관 앞에서 산 단풍 올려다보기",
+   "hintEn": "Look up at the mountain's colors from the gym",
+   "rx": "^체육관$",
+   "xp": 60,
+   "say": "요즘은 수업 끝나고 정병산 쪽 색이 어제랑 다른지 보는 재미가 있어요.",
+   "sayEn": "Lately it's fun to check after class whether the mountain's colors changed since yesterday."
+  },
+  {
+   "id": "camellia",
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "icon": "🌺",
+   "t": "겨울에 피는 동백",
+   "en": "Winter camellias",
+   "hint": "동백관 앞에서 학교 꽃 찾아보기",
+   "hintEn": "Look for the school flower at Dongbaek Hall",
+   "rx": "동백관",
+   "xp": 70,
+   "say": "다른 꽃 다 진 겨울에 동백이 피니까 학교 꽃으로 골랐대요.",
+   "sayEn": "Camellias bloom in winter when everything else is gone, which is why they became the school flower."
+  },
+  {
+   "id": "grad",
+   "months": [
+    2
+   ],
+   "icon": "🎓",
+   "t": "졸업식",
+   "en": "Graduation",
+   "hint": "인문대학 앞 졸업 사진 구경하기",
+   "hintEn": "Catch graduation photos by the College of Humanities",
+   "rx": "인문대학",
+   "xp": 50,
+   "say": "졸업식 날엔 꽃다발 파는 줄이 정문까지 이어져요.",
+   "sayEn": "On graduation day the flower bouquet line reaches all the way to the gate."
+  }
  ]
 }
