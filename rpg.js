@@ -41,7 +41,8 @@
       ...own,
       { id: "all20", t: L("건물 20곳 발견", "Discover 20 buildings"), list: inside, goal: 20, xp: 200 },
       { id: "all40", t: L("캠퍼스 건물 40곳 발견", "Discover 40 campus buildings"), list: inside, goal: 40, xp: 400 },
-      { id: "all80", t: L("캠퍼스 건물 80곳 발견", "Discover 80 campus buildings"), list: inside, goal: 80, xp: 800 }
+      // 건물이 80곳보다 적은 캠퍼스는 전부 찾기로 줄인다
+      { id: "all80", t: L(`캠퍼스 건물 ${Math.min(80, inside.length)}곳 발견`, `Discover ${Math.min(80, inside.length)} campus buildings`), list: inside, goal: Math.min(80, inside.length), xp: 800 }
     ].filter(q => q.list.length >= q.goal);
     R.progress = q => q.list.filter(B => S.seen[bkey(B)]).length;
     R.current = () => Q.find(q => !S.done[q.id]) || null;

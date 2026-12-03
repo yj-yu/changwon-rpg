@@ -1,5 +1,5 @@
 /* school.js: 이 저장소의 학교 설정. 엔진 파일은 지거국, 국립대 *-rpg 저장소가 같고 학교마다 다른 것은 이 파일, content/*.json, tools/site.json, campus.json 뿐이다.
-   지금 campus.json 과 start 는 공용 뼈대(경북대 지도)를 임시로 쓴다. 실제 캠퍼스 지도를 맞출 때 start, yaw, quests 를 함께 바꾼다. */
+   campus.json 은 국립창원대 창원캠퍼스 OSM(tools/site.json). start 는 창원대학로 정문 안쪽. */
 window.SCHOOL = {
  "id": "changwon",
  "short": [
@@ -15,10 +15,10 @@ window.SCHOOL = {
   "Changwon campus"
  ],
  "start": [
-  320,
-  581
+  -212,
+  112
  ],
- "yaw": -2.567,
+ "yaw": 2.419,
  "titles": [
   [
    1,
@@ -70,55 +70,85 @@ window.SCHOOL = {
   {
    "id": "lib",
    "t": [
-    "도서관 찾아가기",
-    "Visit the library"
+    "중앙도서관 찾아가기",
+    "Visit the Central Library"
    ],
    "kind": "library",
    "goal": 1,
    "xp": 50
   },
   {
-   "id": "lab",
+   "id": "eng",
    "t": [
-    "연구동 세 곳 둘러보기",
-    "Visit three research buildings"
+    "공대 1~5호관 가운데 네 곳 둘러보기",
+    "Visit four of Engineering Bldgs 1 to 5"
    ],
-   "kind": "lab",
+   "rx": "^공대 ?[1-5]호관",
+   "goal": 4,
+   "xp": 120
+  },
+  {
+   "id": "ind",
+   "t": [
+    "산학협동관 세 동 찾기",
+    "Find all three Industry Cooperation Halls"
+   ],
+   "rx": "산학협동관",
    "goal": 3,
    "xp": 100
   },
   {
-   "id": "food",
+   "id": "art",
    "t": [
-    "식당과 카페 두 곳 찾기",
-    "Find two places to eat"
+    "예술대 네 동 둘러보기",
+    "Tour the four College of Arts buildings"
    ],
-   "kind": "food",
-   "goal": 2,
-   "xp": 60
+   "rx": "예술대",
+   "goal": 4,
+   "xp": 100
   },
   {
-   "id": "club",
+   "id": "sci",
    "t": [
-    "학생회관이나 체육관 들르기",
-    "Drop by the student center or gym"
+    "자연대 세 동 들르기",
+    "Drop by three College of Natural Sciences buildings"
    ],
-   "kind": "club",
-   "goal": 1,
-   "xp": 50
+   "rx": "자연대",
+   "goal": 3,
+   "xp": 90
+  },
+  {
+   "id": "hum",
+   "t": [
+    "인문대, 사회과학대, 경상대 들르기",
+    "Visit Humanities, Social Sciences and Business"
+   ],
+   "rx": "인문대학|사회과학대학|경상대학",
+   "goal": 3,
+   "xp": 90
   },
   {
    "id": "dorm",
    "t": [
-    "생활관 세 곳 둘러보기",
-    "Tour three dorms"
+    "생활관 다섯 동 둘러보기",
+    "Tour five dorm buildings"
    ],
    "kind": "dorm",
-   "goal": 3,
-   "xp": 80
+   "goal": 5,
+   "xp": 90
+  },
+  {
+   "id": "club",
+   "t": [
+    "체육관 들르기",
+    "Drop by the gym"
+   ],
+   "kind": "club",
+   "goal": 1,
+   "xp": 50
   }
  ],
- "testBuilding": "본관"
-};
+ "testBuilding": "대학본부"
+}
 document.documentElement.style.setProperty("--c1", "#003c8f");
 document.documentElement.style.setProperty("--c2", "#f39800");

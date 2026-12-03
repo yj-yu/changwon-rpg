@@ -2,12 +2,32 @@
  "note": "공개 자료로 확인한 사실만. 실존 인물 이름 금지. 출처는 docs/CONTENT.md. 각 항목에 en.",
  "facts": [
   {
-   "t": "국립창원대학교는 경남 창원시에 있다.",
-   "en": "Changwon National University is in Changwon, South Gyeongsang."
+   "t": "국립창원대학교는 경남 창원시 의창구, 정병산 아래에 있다.",
+   "en": "Changwon National University sits below Jeongbyeongsan in Uichang-gu, Changwon."
   },
   {
-   "t": "기계 공업 도시 창원 한가운데에 있는 국립대다.",
-   "en": "A national university in the middle of the industrial city of Changwon."
+   "t": "1969년 마산교육대학으로 문을 열었고, 1983년부터 마산 가포동에서 지금의 창원 캠퍼스로 옮겨 왔다.",
+   "en": "It opened in 1969 as Masan College of Education and began moving from Gapo-dong in Masan to this Changwon campus in 1983."
+  },
+  {
+   "t": "1985년 창원대학이 되었고 1991년 종합대학교로 바뀌었다. 2023년에 이름을 국립창원대학교로 바꿨다.",
+   "en": "It became Changwon College in 1985 and a full university in 1991. In 2023 it took the name Changwon National University."
+  },
+  {
+   "t": "학교 꽃은 동백, 학교 새는 봉황이다. 캠퍼스에는 동백관이라는 건물도 있다.",
+   "en": "The school flower is the camellia (dongbaek) and the school bird the phoenix. Campus even has a Dongbaek (Camellia) Hall."
+  },
+  {
+   "t": "창원은 계획된 기계 공업 도시다. 그래서 산학협동관과 메카트로닉스 연구처럼 공단과 함께 하는 공학 연구가 많다.",
+   "en": "Changwon is a planned machine-industry city, so plenty of engineering work here, like mechatronics research, is done with the industrial complex."
+  },
+  {
+   "t": "2026년 3월 경남도립남해대학, 경남도립거창대학과 합쳐 남해, 거창 캠퍼스가 생겼다.",
+   "en": "In March 2026 it merged with the provincial colleges in Namhae and Geochang, which became its Namhae and Geochang campuses."
+  },
+  {
+   "t": "캠퍼스 남동쪽 끝은 창원중앙역과 가깝다. KTX를 타고 오면 걸어서 들어올 수 있다.",
+   "en": "The southeast corner of campus is close to Changwon Jungang Station. Arrive by KTX and you can walk in."
   }
  ],
  "kind": {
