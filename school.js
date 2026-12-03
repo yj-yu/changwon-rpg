@@ -181,3 +181,14 @@ window.SCHOOL.landmarks = [
  {"id": "gate", "kind": "gate", "style": "arch", "at": [-212, 112], "name": ["창원대학교 정문", "CWNU Main Gate"], "plate": ["국립창원대학교", "CHANGWON NATIONAL UNIVERSITY"], "about": ["창원대학교 정문. 학교 이름판 아래로 오늘도 많은 사람이 드나들어요.", "CWNU Main Gate. Plenty of people pass under the school sign every day."]},
  {"id": "mascot", "kind": "animal", "at": [-190, -40]}
 ];
+
+/* 교내 셔틀(공용 school-routes.js): loop는 campus-traffic.js 의 고리 이름, stops는 [id, 한국어, English, 건물 이름, 건물이 없을 때 [x, z], 길에서 물러설 거리] */
+window.SCHOOL.shuttle = Object.assign({ loop: "east", stops: [
+    ["gate", "정문", "Main Gate", null, [-212, 55], 3.5],
+    ["hq", "대학본부", "Administration Building", "대학본부", null, 3.5],
+    ["lib", "중앙도서관", "Central Library", "창원대학교 중앙도서관", null, 3.5],
+    ["hum", "인문대학", "College of Humanities", "인문대학", null, 3.5],
+    ["dongbaek", "동백관", "Dongbaek Hall", "동백관", null, 3.5],
+    ["arts", "예술대", "College of Arts", "예술대 2호관", null, 3.5],
+    ["field", "대운동장", "Main Field", null, [60, 170], 3.5]
+  ] }, window.SCHOOL.shuttle || {});
