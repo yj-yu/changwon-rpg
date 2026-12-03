@@ -1,0 +1,183 @@
+/* school.js: 이 저장소의 학교 설정. 엔진 파일은 지거국, 국립대 *-rpg 저장소가 같고 학교마다 다른 것은 이 파일, content/*.json, tools/site.json, campus.json 뿐이다.
+   campus.json 은 국립창원대 창원캠퍼스 OSM(tools/site.json). start 는 창원대학로 정문 안쪽. */
+window.SCHOOL = {
+ "id": "changwon",
+ "short": [
+  "창원대",
+  "CWNU"
+ ],
+ "full": [
+  "국립창원대학교",
+  "Changwon National University"
+ ],
+ "campus": [
+  "창원캠퍼스",
+  "Changwon campus"
+ ],
+ "start": [
+  -212,
+  112
+ ],
+ "yaw": 2.419,
+ "titles": [
+  [
+   1,
+   "새내기",
+   "Freshman"
+  ],
+  [
+   3,
+   "캠퍼스 산책러",
+   "Campus Stroller"
+  ],
+  [
+   5,
+   "지도 장인",
+   "Campus Cartographer"
+  ],
+  [
+   8,
+   "연못 벤치 단골",
+   "Pond Bench Regular"
+  ],
+  [
+   12,
+   "도서관 단골",
+   "Library Regular"
+  ],
+  [
+   16,
+   "연구실 야행성",
+   "Lab Night Owl"
+  ],
+  [
+   20,
+   "졸업 프로젝트 생존자",
+   "Capstone Survivor"
+  ],
+  [
+   25,
+   "캠퍼스 안내자",
+   "Campus Guide"
+  ],
+  [
+   30,
+   "창원대 전설",
+   "CWNU Legend"
+  ]
+ ],
+ "quests": [
+  {
+   "id": "lib",
+   "t": [
+    "중앙도서관 찾아가기",
+    "Visit the Central Library"
+   ],
+   "kind": "library",
+   "goal": 1,
+   "xp": 50
+  },
+  {
+   "id": "eng",
+   "t": [
+    "공대 1~5호관 가운데 네 곳 둘러보기",
+    "Visit four of Engineering Bldgs 1 to 5"
+   ],
+   "rx": "^공대 ?[1-5]호관",
+   "goal": 4,
+   "xp": 120
+  },
+  {
+   "id": "ind",
+   "t": [
+    "산학협동관 세 동 찾기",
+    "Find all three Industry Cooperation Halls"
+   ],
+   "rx": "산학협동관",
+   "goal": 3,
+   "xp": 100
+  },
+  {
+   "id": "art",
+   "t": [
+    "예술대 네 동 둘러보기",
+    "Tour the four College of Arts buildings"
+   ],
+   "rx": "예술대",
+   "goal": 4,
+   "xp": 100
+  },
+  {
+   "id": "sci",
+   "t": [
+    "자연대 세 동 들르기",
+    "Drop by three College of Natural Sciences buildings"
+   ],
+   "rx": "자연대",
+   "goal": 3,
+   "xp": 90
+  },
+  {
+   "id": "hum",
+   "t": [
+    "인문대, 사회과학대, 경상대 들르기",
+    "Visit Humanities, Social Sciences and Business"
+   ],
+   "rx": "인문대학|사회과학대학|경상대학",
+   "goal": 3,
+   "xp": 90
+  },
+  {
+   "id": "dorm",
+   "t": [
+    "생활관 다섯 동 둘러보기",
+    "Tour five dorm buildings"
+   ],
+   "kind": "dorm",
+   "goal": 5,
+   "xp": 90
+  },
+  {
+   "id": "club",
+   "t": [
+    "체육관 들르기",
+    "Drop by the gym"
+   ],
+   "kind": "club",
+   "goal": 1,
+   "xp": 50
+  }
+ ],
+ "testBuilding": "대학본부"
+}
+document.documentElement.style.setProperty("--c1", "#003c8f");
+document.documentElement.style.setProperty("--c2", "#f39800");
+/* school-mascot: 학교 색과 상징물(mascot.js, loading.js가 읽는다). 출처는 mascot.source */
+Object.assign(window.SCHOOL, {
+ "colors": {
+  "main": "#003f88",
+  "accent": "#5bc0eb"
+ },
+ "mascot": {
+  "kind": "blob",
+  "hat": "fin",
+  "body": "#2f6fc0",
+  "accent": "#5bc0eb",
+  "name": [
+   "방패둥이 (게임 창작)",
+   "Shieldy (fan-made)"
+  ],
+  "about": [
+   "창원대는 아직 공식 마스코트가 없어 게임에서 만든 친구예요. 학교의 새 상징은 방패가 배, 로켓, 우주선으로 이어지는 신뢰의 방패예요.",
+   "Changwon has no official mascot yet, so this buddy is made up for the game. The school's new emblem is a Shield of Trust that becomes a boat, a rocket and a spacecraft."
+  ],
+  "source": "https://dhnews.co.kr/news/view/1065574645973731",
+  "emoji": "🛡️"
+ }
+});
+
+/* school-landmarks: 대표 랜드마크(campus-landmarks.js가 읽는다). 자리는 OSM 노드와 길, 모양은 공개 자료 설명을 보고 단순화한 것 */
+window.SCHOOL.landmarks = [
+ {"id": "gate", "kind": "gate", "style": "arch", "at": [-212, 112], "name": ["창원대학교 정문", "CWNU Main Gate"], "plate": ["국립창원대학교", "CHANGWON NATIONAL UNIVERSITY"], "about": ["창원대학교 정문. 학교 이름판 아래로 오늘도 많은 사람이 드나들어요.", "CWNU Main Gate. Plenty of people pass under the school sign every day."]},
+ {"id": "mascot", "kind": "animal", "at": [-190, -40]}
+];
