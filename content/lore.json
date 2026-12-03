@@ -1,0 +1,94 @@
+{
+ "note": "학교마다 다른 걷는 사람 대사. talk은 아무 데서나, near는 rx에 맞는 건물이 120m 안에 있을 때. 공개 자료 바탕, 실존 인물 이름 금지.",
+ "talk": [
+  {
+   "t": "정병산이 학교 바로 뒤에 있어요. 아침마다 산 색깔 보는 재미가 있어요.",
+   "en": "Jeongbyeongsan is right behind campus. I enjoy checking its colors every morning."
+  },
+  {
+   "t": "KTX 타고 와서 창원중앙역에서 걸어 들어와요. 집 갈 때 편해요.",
+   "en": "I take the KTX and walk in from Changwon Jungang Station. Going home is easy."
+  },
+  {
+   "t": "학교 꽃이 동백이에요. 겨울에 피는 꽃이라 멋있잖아요.",
+   "en": "Our flower is the camellia. It blooms in winter. Pretty cool, right?"
+  },
+  {
+   "t": "학교 새가 봉황이래요. 실제로 본 사람은 아직 없어요.",
+   "en": "The school bird is the phoenix. Nobody's actually seen one yet."
+  },
+  {
+   "t": "서쪽으로 도청, 시청이 이웃이라 동네 길이 넓고 반듯해요.",
+   "en": "The provincial and city halls are neighbors to the west, so the streets are wide and straight."
+  },
+  {
+   "t": "공대 친구들은 공단 견학 다녀오면 진로 얘기가 많아져요.",
+   "en": "Engineering friends talk a lot more about careers after an industrial park visit."
+  },
+  {
+   "t": "마산교육대학으로 시작해서 마산에서 여기로 옮겨 왔대요.",
+   "en": "It began as Masan National College of Education, then moved here from Masan."
+  },
+  {
+   "t": "여기를 봉림 캠퍼스라고도 불러요. 학생회관 이름도 봉림관이고요.",
+   "en": "People call it Bongnim campus too. Even the student hall is named Bongnim Hall."
+  },
+  {
+   "t": "남해, 거창에 사천까지 캠퍼스가 생겼대요. 학교가 점점 넓어져요.",
+   "en": "There are campuses in Namhae, Geochang, and even Sacheon now. The school keeps growing."
+  },
+  {
+   "t": "저녁엔 운동장에서 동네 분들이랑 같이 걸어요. 분위기가 편해요.",
+   "en": "In the evening I walk the field alongside people from the neighborhood. It's relaxed."
+  },
+  {
+   "t": "봄이 오면 진해 군항제 소식에 마음이 먼저 들떠요.",
+   "en": "When spring comes, news of the Jinhae cherry blossom festival gets me excited first."
+  },
+  {
+   "t": "청운지 옆 벤치는 공강 때 쉬기 좋아요.",
+   "en": "The benches by Cheongun Pond are great for a free period."
+  },
+  {
+   "t": "동백은 겨울을 버티는 꽃이래요. 기말고사 버티는 저랑 닮았어요.",
+   "en": "They say the camellia endures winter. Like me enduring finals."
+  }
+ ],
+ "near": [
+  {
+   "rx": "중앙도서관",
+   "t": "도서관 1층엔 박물관이 있어요. 공부하다 막히면 유물 보러 내려가요.",
+   "en": "There's a museum on the library's first floor. When I'm stuck, I go look at artifacts."
+  },
+  {
+   "rx": "봉림관|사림관",
+   "t": "학생회관 앞에선 동아리 홍보 소리가 끊이질 않아요.",
+   "en": "In front of the student halls, club promos never stop."
+  },
+  {
+   "rx": "동백관",
+   "t": "동백관 지나갈 때마다 학교 꽃이 동백인 게 떠올라요.",
+   "en": "Every time I pass Dongbaek Hall, I remember the school flower is the camellia."
+  },
+  {
+   "rx": "대학본부",
+   "t": "대학본부 앞에서 정병산 올려다보면 마음이 좀 놓여요.",
+   "en": "Looking up at Jeongbyeongsan from the administration building calms me down."
+  },
+  {
+   "rx": "생활관",
+   "t": "생활관 창밖으로 산이 보여서 아침에 일어나기 조금 덜 힘들어요.",
+   "en": "Seeing the mountain from the dorm makes getting up a little easier."
+  },
+  {
+   "rx": "체육관",
+   "t": "체육관 다녀오면 산바람이 땀을 금방 말려 줘요.",
+   "en": "After the gym the mountain breeze dries you off quickly."
+  },
+  {
+   "rx": "공대",
+   "t": "공대 건물은 밤늦게까지 불이 켜져 있어요. 기계 소리도 가끔 들려요.",
+   "en": "The engineering buildings stay lit late. Sometimes you hear machines running."
+  }
+ ]
+}
