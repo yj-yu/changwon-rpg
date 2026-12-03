@@ -15,8 +15,8 @@ window.SCHOOL = {
   "Changwon campus"
  ],
  "start": [
-  -212,
-  112
+  -192,
+  89
  ],
  "yaw": 2.419,
  "titles": [
