@@ -126,11 +126,12 @@
   {
    "id": "fest",
    "months": [
-    5
+    9,
+    10
    ],
    "icon": "🎉",
-   "t": "축제 주간",
-   "en": "Festival week",
+   "t": "봉림대동제",
+   "en": "Bongnim Daedongje festival",
    "hint": "사림관 앞 무대 구경 가기",
    "hintEn": "Go see the stage by Sarim Hall",
    "rx": "사림관",
