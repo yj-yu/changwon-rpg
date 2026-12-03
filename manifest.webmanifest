@@ -1,0 +1,41 @@
+{
+ "name": "창원대 RPG",
+ "short_name": "창원대 RPG",
+ "description": "국립창원대학교 창원캠퍼스를 걸어 다니는 3D 캠퍼스 RPG (비공식 팬 프로젝트)",
+ "lang": "ko",
+ "start_url": "./",
+ "scope": "./",
+ "id": "./",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "any",
+ "background_color": "#003f88",
+ "theme_color": "#003f88",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "categories": [
+  "games",
+  "education"
+ ]
+}
