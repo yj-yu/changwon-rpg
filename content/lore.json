@@ -233,5 +233,70 @@
    "say": "졸업식 날엔 꽃다발 파는 줄이 정문까지 이어져요.",
    "sayEn": "On graduation day the flower bouquet line reaches all the way to the gate."
   }
- ]
+ ],
+ "fortune": {
+  "lines": [
+   {
+    "t": "오늘 정병산 능선이 유난히 선명하다. 수업 사이에 한 번 올려다보자.",
+    "en": "Jeongbyeongsan's ridge is extra sharp today. Look up between classes."
+   },
+   {
+    "t": "봉림관 앞 약속에 상대가 먼저 와 있다.",
+    "en": "For your meeting in front of Bongnim Hall, the other person is already there."
+   },
+   {
+    "t": "청운지 물에 산 그림자가 비친다. 바람 없는 하루가 될 듯.",
+    "en": "The mountain's shadow lies on Cheongun Pond. Looks like a windless day."
+   },
+   {
+    "t": "창원중앙역 기차 시간을 여유 있게 맞춘다.",
+    "en": "You make your train at Changwon Jungang Station with time to spare."
+   },
+   {
+    "t": "동백처럼 버티는 힘이 붙는 날. 기말고사도 겁나지 않는다.",
+    "en": "A day you hold on like the camellia. Even finals don't scare you."
+   },
+   {
+    "t": "누비자 정류장에 자전거가 딱 한 대 남아 있다.",
+    "en": "There's exactly one Nubija bike left at the station."
+   }
+  ],
+  "items": [
+   {
+    "i": "🌺",
+    "n": "붉은 동백꽃",
+    "en": {
+     "n": "Red camellia"
+    }
+   },
+   {
+    "i": "🪶",
+    "n": "봉황 깃털",
+    "en": {
+     "n": "Phoenix feather"
+    }
+   },
+   {
+    "i": "🚲",
+    "n": "누비자 자전거 벨",
+    "en": {
+     "n": "Nubija bike bell"
+    }
+   },
+   {
+    "i": "🚄",
+    "n": "창원중앙역 KTX 표",
+    "en": {
+     "n": "KTX ticket from Changwon Jungang"
+    }
+   },
+   {
+    "i": "📮",
+    "n": "청운지 엽서",
+    "en": {
+     "n": "Cheongun Pond postcard"
+    }
+   }
+  ]
+ }
 }
