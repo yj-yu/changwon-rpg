@@ -134,5 +134,133 @@
   {"id": "pondpostcard", "icon": "🖼️", "n": "청운지 산 그림자 엽서", "d": "바람 없는 날 물에 비친 정병산을 담은 엽서.", "at": {"area": "^청운지$"}, "en": {"n": "Cheongunji reflection postcard", "d": "A postcard of Jeongbyeongsan reflected in the still water."}},
   {"id": "trailstamp", "icon": "🔖", "n": "둘레길 스탬프", "d": "산자락 정자 앞에서 찍은 창원 둘레길 스탬프. 모으다 보면 주말이 산에서 끝난다.", "at": {"poi": "월유정정자스탬프"}, "en": {"n": "Trail stamp", "d": "A Changwon trail stamp from the pavilion on the mountainside. Collect enough and your weekends end up on the mountain."}},
   {"id": "nubijabell", "icon": "🚲", "n": "누비자 자전거 벨", "d": "학교 앞 공영 자전거 정류장에서 떨어진 벨. 반듯한 창원 길은 자전거 타기 좋다.", "at": {"poi": "누비자"}, "en": {"n": "Nubija bike bell", "d": "Dropped at the public bike station in front of school. Changwon's straight streets are made for cycling."}}
+ ],
+ "folks": [
+  {
+   "id": "camelliafresh",
+   "icon": "🌺",
+   "n": "동백꽃 찾는 새내기",
+   "role": "기말고사 부적으로 동백꽃을 찾는 1학년",
+   "at": {
+    "near": "^동백관$"
+   },
+   "trail": "shield",
+   "find": "camellia",
+   "lines": [
+    "학교 꽃이 동백이래요. 겨울에도 피니까 기말고사 버티는 사람한테 딱이라고요.",
+    "선배가 시험 기간에 동백꽃 하나 챙기면 든든하다고 해서 찾는 중이에요.",
+    "학교 상징이 캠퍼스 곳곳에 숨어 있대요. 봉황 깃털이랑 신뢰의 방패도요. 같이 찾아봐요."
+   ],
+   "en": {
+    "n": "Camellia-hunting freshman",
+    "role": "A first-year looking for a camellia as a finals charm",
+    "lines": [
+     "The school flower is the camellia. It blooms in winter, so it suits anyone surviving finals.",
+     "A senior said carrying one during exams feels reassuring, so I'm looking.",
+     "School symbols are hidden all over campus, like phoenix feathers and the Shield of Trust. Let's find them together."
+    ]
+   }
+  },
+  {
+   "id": "destinysenior",
+   "icon": "🎶",
+   "n": "봉림대동제 기획 선배",
+   "role": "가을 축제 무대를 세우는 3학년",
+   "at": {
+    "spot": "field",
+    "area": "^운동장$"
+   },
+   "find": "destinyband",
+   "lines": [
+    "가을엔 여기 봉림대동제 무대가 서. 2025년 주제가 필연이었지.",
+    "우연의 조각이 모여 꼭 만나야 할 만남이 된다나. 축제 주제치고 꽤 낭만적이지?",
+    "저녁엔 동네 분들도 트랙을 같이 걸어. 축제 아닌 날에도 사람 냄새가 나.",
+    "손목띠 하나 굴러다니던데, 네가 줍는다면 그것도 필연이다."
+   ],
+   "en": {
+    "n": "Bongnim Festival planner",
+    "role": "A junior who builds the fall festival stage",
+    "lines": [
+     "In fall the Bongnim Festival stage goes up here. The 2025 theme was Destiny.",
+     "Pieces of chance adding up to a meeting that had to happen. Pretty romantic for a festival, right?",
+     "In the evening, neighbors walk the track with us. Even off-festival, it feels lively.",
+     "There's a wristband rolling around. If you pick it up, that's destiny too."
+    ]
+   }
+  },
+  {
+   "id": "hiker",
+   "icon": "⛰️",
+   "n": "정병산 주말 등산객",
+   "role": "주말마다 학교 뒷산을 오르는 동네 주민",
+   "at": {
+    "spot": "park"
+   },
+   "trail": "underthemountain",
+   "lines": [
+    "주말마다 정병산 오르는 동네 사람이에요. 학교 뒤가 바로 산이라 좋아요.",
+    "고려 때는 전단산이라 불렀대요. 능선에 오르면 바둑판 같은 시가지가 다 보여요.",
+    "날 맑으면 주남저수지까지 보이니, 학생도 공부하다 막히면 한번 올라가 봐요."
+   ],
+   "en": {
+    "n": "Weekend hiker",
+    "role": "A local who climbs the mountain behind campus every weekend",
+    "lines": [
+     "I'm a local who hikes Jeongbyeongsan every weekend. The mountain right behind the school is a perk.",
+     "In the Goryeo era it was called Jeondansan. From the ridge you see the whole grid-shaped city.",
+     "On clear days you can see Junam Reservoir. If your studying gets stuck, climb up once."
+    ]
+   }
+  },
+  {
+   "id": "museumhelper",
+   "icon": "🏺",
+   "n": "도서관 1층 박물관 도우미",
+   "role": "공강마다 박물관 안내를 돕는 학생",
+   "at": {
+    "near": "^창원대학교 중앙도서관$"
+   },
+   "trail": "masanbongrim",
+   "find": "artifactcard",
+   "lines": [
+    "도서관 1층에 박물관이 있는 거, 의외로 모르는 사람이 많아요.",
+    "마산교대 시절 향토 전시실에서 시작해서 지금은 유물이 1만 1천여 점이에요.",
+    "학교도 1983년에 마산 가포동에서 여기로 이사 왔고, 이름은 참 여러 번 바꿨죠.",
+    "유물 카드 한 장 흘렸는데, 보이면 가져가요."
+   ],
+   "en": {
+    "n": "Library museum helper",
+    "role": "A student who helps guide the museum between classes",
+    "lines": [
+     "Surprisingly few people know there's a museum on the library's first floor.",
+     "It began as a local history room in the Masan teachers' college days and now holds about 11,000 artifacts.",
+     "The school itself moved here from Gapo-dong, Masan, in 1983, and it's changed names many times.",
+     "I dropped an artifact card. Take it if you see it."
+    ]
+   }
+  },
+  {
+   "id": "bongnimregular",
+   "icon": "🤝",
+   "n": "봉림관 약속 단골",
+   "role": "약속 장소를 늘 봉림관으로 잡는 2학년",
+   "at": {
+    "near": "^봉림관$"
+   },
+   "lines": [
+    "학생회관 이름이 봉림관이에요. 그래서 다들 봉림관 앞에서 보자고 해요.",
+    "이 캠퍼스를 봉림 캠퍼스라고도 부르잖아요. 동네 이름 봉림은 옛 절터 봉림사지에서도 만날 수 있대요.",
+    "약속 끝나면 청운지 벤치까지 걷는 게 제 코스예요. 바람 없는 날엔 산 그림자가 물에 그대로 비쳐요."
+   ],
+   "en": {
+    "n": "Bongnimgwan meetup regular",
+    "role": "A sophomore who always sets meetups at Bongnimgwan",
+    "lines": [
+     "The student center is called Bongnimgwan, so everyone says meet in front of it.",
+     "People call this the Bongnim campus too. You'll find the name Bongnim at the old Bongnimsa temple site nearby as well.",
+     "After meeting friends I walk to the benches at Cheongunji. On still days the mountain's shadow sits right on the water."
+    ]
+   }
+  }
  ]
 }
