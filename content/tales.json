@@ -374,5 +374,34 @@
     ]
    }
   }
+ ],
+ "clubs": [
+  {
+   "n": "밴드 동아리 코뮤즈",
+   "d": "교내 중앙 밴드 동아리. 정기 공연을 열고 벚꽃 필 때면 캠퍼스에서 버스킹을 한다.",
+   "en": {
+    "n": "Comuse band club",
+    "d": "The main campus band club. They hold regular concerts and busk on campus when the cherry blossoms are out."
+   }
+  },
+  {
+   "n": "야구 동아리 타이푼",
+   "d": "1982년에 시작했다. 토요일마다 훈련하고 다른 학교, 사회인 팀과 친선 경기를 한다.",
+   "en": {
+    "n": "Typhoon baseball club",
+    "d": "Started in 1982. They train every Saturday and play friendly games against other schools and local amateur teams."
+   }
+  },
+  {
+   "n": "사진 동아리 APC",
+   "d": "1979년부터 이어진 사진 예술 연구회. 동아리방 암실에서 필름을 직접 현상한다.",
+   "en": {
+    "n": "APC photography club",
+    "d": "A photo art society running since 1979. Members develop film themselves in the club room darkroom."
+   }
+  },
+  null,
+  null,
+  null
  ]
 }

@@ -25,6 +25,7 @@
 - 2025 봉림대동제 주제 필연과 주민 참여: 뉴시스 https://www.newsis.com/view/NISX20250929_0003348471
 - 정병산(창원 주산, 고려 때 전단산, 정상 조망과 주남저수지, 인근 봉림사지): https://www.ktriptips.com/kor/tourspot/126770
 - 창원둘레길 스탬프, 누비자 정류장, 창원중앙역: OpenStreetMap 이름
+- 동아리: http://press.changwon.ac.kr/news/articleView.html?idxno=3051145
 
 ## 졸업작품 시운전 (2026-12-04)
 - 국립창원대학교 메카트로닉스대학 학과소개: https://www.changwon.ac.kr/c_m/cm/cntnts/cntntsView.do?cntntsId=5024&mi=13629 (기계공학전공 제3공학관, 전기공학전공 제5공학관, 스마트제조융합전공 산학협동관 2동). 공동실험실습관은 기존 campus.json 건물명과 번호 7을 사용했다.
