@@ -18,3 +18,10 @@
 | 교지 넓이, 교화 동백의 뜻, 교기 색, 운동장과 도서관과 박물관 지역 개방 | 한국민족문화대백과사전 「창원대학교」 https://encykorea.aks.ac.kr/Article/E0055490 |
 | 박물관이 마산교대 향토 전시실에서 시작, 1986년 대학 박물관 | 한국어 위키백과 「국립창원대학교」 https://ko.wikipedia.org/wiki/국립창원대학교 |
 | 2025년 봉림대동제(9월 30일~10월 2일), 게임 속 이달의 행사 | https://www.newsis.com/view/NISX20250929_0003348471 |
+
+## 이야기 길(tales.json)
+- 이야기 길과 명물 찾기(campus-tales.js)는 위 facts.json 출처(마산교육대학과 이름 변화, 1983 이전, 봉림 캠퍼스, 도서관과 박물관, 동백과 봉황, 교기 색, 공단 연구, 사천 우주항공 캠퍼스)와 roles.json 명소, lore.json 소재를 다시 엮었다.
+- 새 심벌 신뢰의 방패(방패, 배, 로켓, 우주선, 가야 철문화): 대학저널 https://dhnews.co.kr/news/view/1065574645973731
+- 2025 봉림대동제 주제 필연과 주민 참여: 뉴시스 https://www.newsis.com/view/NISX20250929_0003348471
+- 정병산(창원 주산, 고려 때 전단산, 정상 조망과 주남저수지, 인근 봉림사지): https://www.ktriptips.com/kor/tourspot/126770
+- 창원둘레길 스탬프, 누비자 정류장, 창원중앙역: OpenStreetMap 이름
