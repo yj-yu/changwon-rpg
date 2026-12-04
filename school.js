@@ -204,5 +204,5 @@ window.SCHOOL.shuttle = Object.assign({ loop: "east", name: ["교내 순환 셔�
   ] }, window.SCHOOL.shuttle || {});
 // 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
 window.SCHOOL.menu = [["아귀찜", "Spicy braised monkfish", "🐟", 1.15, 150], ["복국", "Pufferfish soup", "🍲", 1.13, 170]];
-// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 나무위키 학교 문서에 오래된 건물은 붉은 벽돌이고 2020년 무렵부터 오래된 순으로 고쳐 짓는다고 나옴, 대학본부는 2020년 증축 리모델링 준공(대학저널 기사)
-window.SCHOOL.facades = { mix: { brick: .6, ribbon: .15, stone: .15, glass: .1 }, names: [["^대학본부$", "stone"], ["^생활관", "dorm"]] };
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 나무위키 학교 문서에 오래된 건물은 붉은 벽돌이고 2020년 무렵부터 오래된 순으로 고쳐 짓는다고 나옴, 대학본부는 2020년 증축 리모델링 준공(대학저널 기사) 로드뷰(2026-12-04): 최충경도서관은 금빛 금속판에 가로 띠창, 둥근 모서리, 초록 유리 현관.
+window.SCHOOL.facades = { mix: {brick:.55, ribbon:.2, stone:.15, glass:.1}, names: [["도서관", "ribbon", "#f0b85c"], ["^대학본부$", "stone"], ["^생활관", "dorm"]] };
