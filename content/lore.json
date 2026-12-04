@@ -52,6 +52,22 @@
   {
    "t": "동백은 겨울을 버티는 꽃이래요. 기말고사 버티는 저랑 닮았어요.",
    "en": "They say the camellia endures winter. Like me enduring finals."
+  },
+  {
+   "t": "창원 길은 반듯해서 누비자 자전거 타고 도청까지 금방 가요.",
+   "en": "Changwon's streets are straight, so a Nubija bike gets you to the provincial office fast."
+  },
+  {
+   "t": "정병산 둘레길 스탬프 다 모으는 게 이번 학기 목표예요.",
+   "en": "Collecting every stamp on the Jeongbyeongsan trail is my goal this semester."
+  },
+  {
+   "t": "공장 견학 갔다 온 날은 다들 안전모 자국 난 머리로 학식 먹어요.",
+   "en": "After a factory tour, everyone eats lunch with hard-hat hair."
+  },
+  {
+   "t": "브로츠와프에 학교 사무소가 생겼대요. 교환학생 지도에 폴란드가 들어왔어요.",
+   "en": "The school opened an office in Wroclaw. Poland just appeared on my exchange student map."
   }
  ],
  "near": [
@@ -89,6 +105,61 @@
    "rx": "공대",
    "t": "공대 건물은 밤늦게까지 불이 켜져 있어요. 기계 소리도 가끔 들려요.",
    "en": "The engineering buildings stay lit late. Sometimes you hear machines running."
+  },
+  {
+   "rx": "해양플랜트",
+   "t": "해양플랜트실험동 앞에 서면 바다가 학교 안으로 들어온 것 같아요.",
+   "en": "In front of the offshore plant lab, it feels like the sea has come onto campus."
+  },
+  {
+   "rx": "산학협동관",
+   "t": "산학협동관에선 작업복 입은 사람이랑 과잠 입은 사람이 같은 엘리베이터를 타요.",
+   "en": "At the industry cooperation buildings, people in work uniforms and dept jackets share the elevator."
+  },
+  {
+   "rx": "예술대",
+   "t": "예술대 쪽 창문 너머로 그림이 말라 가는 냄새가 나요.",
+   "en": "Past the art college windows, you can smell paintings drying."
+  },
+  {
+   "rx": "인문대학",
+   "t": "인문대 앞 계단에서 소설 한 권 끝내고 일어나면 해가 기울어 있어요.",
+   "en": "Finish a novel on the humanities steps and the sun has tilted by the time you stand."
+  },
+  {
+   "rx": "자연대",
+   "t": "자연대 복도에는 실험 시간표가 빽빽하게 붙어 있어요. 보기만 해도 바빠요.",
+   "en": "The science building hallway is packed with lab schedules. Just looking makes you busy."
+  },
+  {
+   "rx": "경상대학|사회과학대학",
+   "t": "경상대 앞 벤치는 조별 발표 연습하는 소리로 늘 바빠요.",
+   "en": "The bench outside the business college is always busy with group presentation rehearsals."
+  },
+  {
+   "rx": "청운지",
+   "t": "청운지 물빛이 흐린 날엔 정병산 구름도 같이 비쳐요.",
+   "en": "On cloudy days Cheongunji reflects the clouds over Jeongbyeongsan too."
+  },
+  {
+   "rx": "월류정",
+   "t": "월류정 정자에 올라 바람 쐬면 둘레길 걷는 분들이 인사를 건네요.",
+   "en": "Up at the Wollyujeong pavilion, hikers on the trail say hello as they pass."
+  },
+  {
+   "rx": "창원대학교 학군단",
+   "t": "학군단 앞 운동 소리를 들으면 아침 1교시가 덜 졸려요.",
+   "en": "The ROTC morning drills make first period a little less sleepy."
+  },
+  {
+   "rx": "종합교육관",
+   "t": "종합교육관은 쉬는 시간이면 계단이 사람으로 꽉 차요.",
+   "en": "At break time the stairs of the General Education Building fill up completely."
+  },
+  {
+   "rx": "창원국제사격장|한국사격역사관",
+   "t": "사격장 쪽에서 탕탕 소리가 들리면 대회 기간이래요. 처음엔 놀랐어요.",
+   "en": "If you hear pops from the shooting range, there's a competition on. It startled me the first time."
   }
  ],
  "seasons": [
