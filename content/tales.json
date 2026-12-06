@@ -9,37 +9,71 @@
    "xp": 80,
    "steps": [
     {
-     "at": {"spot": "gate"},
+     "at": {
+      "spot": "gate"
+     },
      "n": "창원대학로 정문",
      "t": "1983년부터 학교가 마산 가포동을 떠나 이쪽으로 옮겨 왔다. 지금은 버스 종점에서 내리면 바로 학교 입구다.",
-     "en": {"n": "Changwondaehak-ro Main Gate", "t": "From 1983 the school left Gapo-dong in Masan and moved here. Today you step off at the bus terminus and you're at the entrance."}
+     "en": {
+      "n": "Changwondaehak-ro Main Gate",
+      "t": "From 1983 the school left Gapo-dong in Masan and moved here. Today you step off at the bus terminus and you're at the entrance."
+     }
     },
     {
-     "at": {"near": "^대학본부$"},
+     "at": {
+      "near": "^대학본부$"
+     },
      "n": "대학본부",
      "t": "마산교육대학, 1978년 마산초급대학, 이듬해 4년제 마산대학, 1985년 창원대학, 1991년 종합대학교, 2023년 국립창원대학교. 이름표를 이렇게 자주 바꾼 학교도 드물다.",
-     "en": {"n": "Administration Building", "t": "Masan College of Education, then Masan Junior College in 1978, a four year Masan College the next year, Changwon College in 1985, a full university in 1991, and Changwon National University in 2023. Few schools have changed name tags this often."}
+     "en": {
+      "n": "Administration Building",
+      "t": "Masan College of Education, then Masan Junior College in 1978, a four year Masan College the next year, Changwon College in 1985, a full university in 1991, and Changwon National University in 2023. Few schools have changed name tags this often."
+     }
     },
     {
-     "at": {"near": "^창원대학교 중앙도서관$"},
+     "at": {
+      "near": "^창원대학교 중앙도서관$"
+     },
      "n": "중앙도서관과 박물관",
      "t": "도서관은 2012년 새 건물로 옮겼고, 1층에는 박물관이 있다. 마산교대 시절 향토 전시실에서 출발해 1986년 대학 박물관이 되었고, 지금은 유물이 1만 1천여 점이다.",
-     "en": {"n": "Central Library and Museum", "t": "The library moved into a new building in 2012, and the museum is on its first floor. It began as a local history room in the teachers college days, became a university museum in 1986, and now holds over 11,000 artifacts."}
+     "en": {
+      "n": "Central Library and Museum",
+      "t": "The library moved into a new building in 2012, and the museum is on its first floor. It began as a local history room in the teachers college days, became a university museum in 1986, and now holds over 11,000 artifacts."
+     }
     },
     {
-     "at": {"near": "^봉림관$"},
+     "at": {
+      "near": "^봉림관$"
+     },
      "n": "봉림관",
      "t": "이 캠퍼스를 봉림 캠퍼스라고도 부른다. 학생회관 이름도 봉림관이다. 동네 이름 봉림은 가까운 옛 절터 봉림사지에서도 만날 수 있다.",
-     "en": {"n": "Bongnim Hall", "t": "This campus is also called Bongnim Campus, and the student center is named Bongnim Hall. You'll find the name Bongnim at the old Bongnimsa temple site nearby too."}
+     "en": {
+      "n": "Bongnim Hall",
+      "t": "This campus is also called Bongnim Campus, and the student center is named Bongnim Hall. You'll find the name Bongnim at the old Bongnimsa temple site nearby too."
+     }
     }
    ],
    "quiz": {
     "q": "창원대가 1969년 처음 문을 열 때 이름은?",
-    "o": ["마산교육대학", "창원공업대학", "경남대학"],
+    "o": [
+     "마산교육대학",
+     "창원공업대학",
+     "경남대학"
+    ],
     "a": 0,
-    "en": {"q": "What was the school called when it opened in 1969?", "o": ["Masan College of Education", "Changwon Technical College", "Gyeongnam College"]}
+    "en": {
+     "q": "What was the school called when it opened in 1969?",
+     "o": [
+      "Masan College of Education",
+      "Changwon Technical College",
+      "Gyeongnam College"
+     ]
+    }
    },
-   "en": {"n": "From Masan to Bongnim", "intro": "Opened in 1969 as Masan College of Education, the school moved from Gapo-dong in Masan to the foot of Jeongbyeongsan in 1983, changing its name several times along the way. Follow the story of its moves and names."}
+   "en": {
+    "n": "From Masan to Bongnim",
+    "intro": "Opened in 1969 as Masan College of Education, the school moved from Gapo-dong in Masan to the foot of Jeongbyeongsan in 1983, changing its name several times along the way. Follow the story of its moves and names."
+   }
   },
   {
    "id": "shield",
@@ -49,37 +83,71 @@
    "xp": 70,
    "steps": [
     {
-     "at": {"near": "^동백관$"},
+     "at": {
+      "near": "^동백관$"
+     },
      "n": "동백관",
      "t": "학교 꽃 동백을 이름에 단 건물. 동백을 고른 까닭은 겨울에도 피는 강인한 생명력 때문이다. 기말고사를 버티는 사람에게 딱 맞는 꽃이다.",
-     "en": {"n": "Dongbaek Hall", "t": "A building named after the school flower, the camellia. It was chosen for its toughness, blooming even in winter. The perfect flower for anyone surviving finals."}
+     "en": {
+      "n": "Dongbaek Hall",
+      "t": "A building named after the school flower, the camellia. It was chosen for its toughness, blooming even in winter. The perfect flower for anyone surviving finals."
+     }
     },
     {
-     "at": {"near": "^대학본부$"},
+     "at": {
+      "near": "^대학본부$"
+     },
      "n": "학교 깃발",
      "t": "학교 깃발은 진한 남색 바탕에 은색 마크와 금색 로고를 얹었다. 대학본부 앞에서 정병산을 올려다보면 깃발 색이 산과 잘 어울린다.",
-     "en": {"n": "School Flag", "t": "The school flag puts a silver mark and gold logo on deep navy. Look up at Jeongbyeongsan from the Administration Building and the flag colors suit the mountain."}
+     "en": {
+      "n": "School Flag",
+      "t": "The school flag puts a silver mark and gold logo on deep navy. Look up at Jeongbyeongsan from the Administration Building and the flag colors suit the mountain."
+     }
     },
     {
-     "at": {"near": "^산학협동관 1동"},
+     "at": {
+      "near": "^산학협동관 1동"
+     },
      "n": "산학협동관",
      "t": "신뢰의 방패에는 가야 시대의 철 문화가 담겼다. 기계 공업 도시 창원에 있는 학교답게 공단과 함께하는 공학 연구가 이 건물들에서 돈다.",
-     "en": {"n": "Industry Collaboration Hall", "t": "The Shield of Trust carries the iron culture of the Gaya era. Fitting for a school in Changwon, a planned machine industry city, joint research with the industrial complex runs through these buildings."}
+     "en": {
+      "n": "Industry Collaboration Hall",
+      "t": "The Shield of Trust carries the iron culture of the Gaya era. Fitting for a school in Changwon, a planned machine industry city, joint research with the industrial complex runs through these buildings."
+     }
     },
     {
-     "at": {"near": "해양플랜트실험동"},
+     "at": {
+      "near": "해양플랜트실험동"
+     },
      "n": "해양플랜트실험동",
      "t": "방패 속 배와 로켓은 그냥 그림이 아니다. 여기서는 바다 위 설비를 연구하고, 2025년에는 항공 산업이 모인 사천에 우주항공 캠퍼스도 열었다.",
-     "en": {"n": "Offshore Plant Lab", "t": "The ship and rocket in the shield aren't just drawings. Offshore equipment is studied here, and in 2025 the school opened an aerospace campus in Sacheon, a city full of aviation industry."}
+     "en": {
+      "n": "Offshore Plant Lab",
+      "t": "The ship and rocket in the shield aren't just drawings. Offshore equipment is studied here, and in 2025 the school opened an aerospace campus in Sacheon, a city full of aviation industry."
+     }
     }
    ],
    "quiz": {
     "q": "새 심벌 신뢰의 방패에 겹쳐 있지 않은 모양은?",
-    "o": ["배", "로켓", "기차"],
+    "o": [
+     "배",
+     "로켓",
+     "기차"
+    ],
     "a": 2,
-    "en": {"q": "Which shape is not part of the new Shield of Trust symbol?", "o": ["A ship", "A rocket", "A train"]}
+    "en": {
+     "q": "Which shape is not part of the new Shield of Trust symbol?",
+     "o": [
+      "A ship",
+      "A rocket",
+      "A train"
+     ]
+    }
    },
-   "en": {"n": "Camellias and the Shield of Trust", "intro": "The school flower is the winter blooming camellia and the school bird is the phoenix. The new symbol is a Shield of Trust layered with a ship, a rocket and a spacecraft. Hunt for the school's symbols around campus."}
+   "en": {
+    "n": "Camellias and the Shield of Trust",
+    "intro": "The school flower is the winter blooming camellia and the school bird is the phoenix. The new symbol is a Shield of Trust layered with a ship, a rocket and a spacecraft. Hunt for the school's symbols around campus."
+   }
   },
   {
    "id": "underthemountain",
@@ -89,37 +157,73 @@
    "xp": 60,
    "steps": [
     {
-     "at": {"spot": "field", "area": "^운동장$"},
+     "at": {
+      "spot": "field",
+      "area": "^운동장$"
+     },
      "n": "대운동장",
      "t": "가을 봉림대동제 무대가 서는 곳. 2025년 주제는 필연이었다. 우연의 조각이 모여 꼭 만나야 할 만남이 된다는 뜻이다. 저녁이면 동네 사람들도 트랙을 함께 걷는다.",
-     "en": {"n": "Main Field", "t": "The stage for the fall Bongnim Festival goes up here. The 2025 theme was Destiny, meaning pieces of chance coming together into a meeting that was meant to be. In the evening, neighbors walk the track too."}
+     "en": {
+      "n": "Main Field",
+      "t": "The stage for the fall Bongnim Festival goes up here. The 2025 theme was Destiny, meaning pieces of chance coming together into a meeting that was meant to be. In the evening, neighbors walk the track too."
+     }
     },
     {
-     "at": {"area": "^청운지$", "spot": "pond"},
+     "at": {
+      "area": "^청운지$",
+      "spot": "pond"
+     },
      "n": "청운지",
      "t": "생활관 아래 작은 저수지. 바람 없는 날엔 산 그림자가 물에 그대로 비친다. 옆 벤치는 공강 때 쉬기 좋다.",
-     "en": {"n": "Cheongunji Pond", "t": "A small reservoir below the dorms. On still days the mountain's shadow sits right on the water. The bench beside it is good for a free period."}
+     "en": {
+      "n": "Cheongunji Pond",
+      "t": "A small reservoir below the dorms. On still days the mountain's shadow sits right on the water. The bench beside it is good for a free period."
+     }
     },
     {
-     "at": {"near": "^생활관1동$"},
+     "at": {
+      "near": "^생활관1동$"
+     },
      "n": "생활관",
      "t": "창밖으로 산이 보여서 아침에 일어나기 조금 덜 힘들다. 산 색깔로 계절이 바뀌는 걸 먼저 안다.",
-     "en": {"n": "Dormitory", "t": "The mountain outside the window makes mornings a little easier. You can tell the season is changing from the mountain's color before anything else."}
+     "en": {
+      "n": "Dormitory",
+      "t": "The mountain outside the window makes mornings a little easier. You can tell the season is changing from the mountain's color before anything else."
+     }
     },
     {
-     "at": {"spot": "park"},
+     "at": {
+      "spot": "park"
+     },
      "n": "정병산 자락",
      "t": "창원의 주산으로 고려 때는 전단산이라 불렸다. 능선에 오르면 반듯한 바둑판 시가지가 한눈에 들어오고, 날이 맑으면 주남저수지까지 보인다.",
-     "en": {"n": "Jeongbyeongsan Foothills", "t": "Changwon's guardian mountain, called Jeondansan in the Goryeo era. From the ridge the city's neat grid of streets spreads out below, and on a clear day you can see Junam Reservoir."}
+     "en": {
+      "n": "Jeongbyeongsan Foothills",
+      "t": "Changwon's guardian mountain, called Jeondansan in the Goryeo era. From the ridge the city's neat grid of streets spreads out below, and on a clear day you can see Junam Reservoir."
+     }
     }
    ],
    "quiz": {
     "q": "고려 시대에 정병산을 부르던 이름은?",
-    "o": ["봉림산", "전단산", "청운산"],
+    "o": [
+     "봉림산",
+     "전단산",
+     "청운산"
+    ],
     "a": 1,
-    "en": {"q": "What was Jeongbyeongsan called in the Goryeo era?", "o": ["Bongnimsan", "Jeondansan", "Cheongunsan"]}
+    "en": {
+     "q": "What was Jeongbyeongsan called in the Goryeo era?",
+     "o": [
+      "Bongnimsan",
+      "Jeondansan",
+      "Cheongunsan"
+     ]
+    }
    },
-   "en": {"n": "Campus Below Jeongbyeongsan", "intro": "Behind campus stands Jeongbyeongsan, Changwon's guardian mountain. Walk from the festival field past the reservoir and the dorms up to the foot of the mountain."}
+   "en": {
+    "n": "Campus Below Jeongbyeongsan",
+    "intro": "Behind campus stands Jeongbyeongsan, Changwon's guardian mountain. Walk from the festival field past the reservoir and the dorms up to the foot of the mountain."
+   }
   },
   {
    "id": "smartmanufacture",
@@ -194,20 +298,248 @@
     "n": "Capstone test run",
     "intro": "A fictional mission inspired by Changwon's mechatronics research. Complete four checklists for a virtual delivery robot: mechanics, electricity, measurement and manufacturing. All stops are outside the buildings."
    }
+  },
+  {
+   "id": "cityrange",
+   "icon": "🎯",
+   "n": "도심 사격장 옆 캠퍼스",
+   "intro": "캠퍼스 담장 너머에 국제 사격장이 있다. 2018년 세계사격선수권대회가 열린 곳이다. 정문에서 출발해 사격장과 역사관을 둘러보자.",
+   "xp": 60,
+   "steps": [
+    {
+     "at": {
+      "spot": "gate"
+     },
+     "n": "정문",
+     "t": "가끔 멀리서 탕, 탕 하는 소리가 들린다면 놀라지 말자. 바로 옆이 사격장이다. 도심 한가운데 국제 규격 사격장이 있는 곳은 세계에서도 드물다.",
+     "en": {
+      "n": "Main Gate",
+      "t": "If you hear faint pops in the distance, don't be alarmed. The shooting range is right next door. An international range in the middle of a city is rare anywhere in the world."
+     }
+    },
+    {
+     "at": {
+      "area": "^창원국제사격장$"
+     },
+     "n": "창원국제사격장",
+     "t": "2018년 8월 31일부터 9월 15일까지 세계사격선수권대회가 여기서 열렸다. 개최지는 2012년 런던 국제사격연맹 총회에서 정해졌고, 한국에서는 1978년 서울 대회 뒤 40년 만이었다. 대회를 앞두고 경기장 대부분을 새로 짓거나 넓혔다.",
+     "en": {
+      "n": "Changwon International Shooting Range",
+      "t": "The ISSF World Championship was held here from August 31 to September 15, 2018. The host was chosen at the 2012 ISSF general assembly in London, and it was the first in Korea in 40 years, since Seoul 1978. Most of the venue was rebuilt or expanded before the event."
+     }
+    },
+    {
+     "at": {
+      "poi": "^한국사격역사관$"
+     },
+     "n": "한국사격역사관",
+     "t": "사격장 곁에 한국 사격의 걸음을 모은 전시관이 있다. 대회 뒤 사격장은 관광 사격장, 산탄총장, 스크린 사격장까지 갖춰 시민도 체험할 수 있는 곳이 되었다.",
+     "en": {
+      "n": "Korea Shooting History Hall",
+      "t": "Beside the range is a hall tracing the history of Korean shooting. After the championship, the range added tourist, shotgun and screen ranges so that residents can try it too."
+     }
+    },
+    {
+     "at": {
+      "near": "^대학본부$"
+     },
+     "n": "대학본부",
+     "t": "총소리 대신 시험 공지에 긴장하는 곳으로 돌아왔다. 오늘 들은 것 하나만 기억하자. 과녁은 한가운데보다 꾸준함이 맞힌다.",
+     "en": {
+      "n": "Main Administration Building",
+      "t": "Back where exam notices, not gunshots, make you tense. Remember one thing from today: steadiness hits the target more than aiming for the center."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "2018년 세계사격선수권대회는 한국에서 몇 년 만에 열렸을까?",
+    "o": [
+     "40년",
+     "10년",
+     "처음"
+    ],
+    "a": 0,
+    "en": {
+     "q": "How long had it been since Korea last hosted the ISSF World Championship before 2018?",
+     "o": [
+      "40 years",
+      "10 years",
+      "It was the first time"
+     ]
+    }
+   },
+   "en": {
+    "n": "Campus Beside a City Range",
+    "intro": "Over the campus wall is an international shooting range, where the 2018 ISSF World Championship was held. Start at the main gate and visit the range and its history hall."
+   }
   }
  ],
  "finds": [
-  {"id": "camellia", "icon": "🌺", "n": "붉은 동백꽃", "d": "겨울에도 피는 학교 꽃. 시험 기간에 하나 챙기면 왠지 든든하다.", "at": {"near": "^동백관$"}, "en": {"n": "Red camellia", "d": "The school flower that blooms even in winter. Somehow reassuring to carry during exams.", "h": "Beside the building named after a winter flower"}, "h": "겨울 꽃 이름을 단 건물 곁"},
-  {"id": "phoenix", "icon": "🪶", "n": "봉황 깃털", "d": "학교 새 봉황의 깃털이라고 우기는 반짝이는 깃털. 실제 봉황을 본 사람은 아직 없다.", "at": {"near": "^대학본부$"}, "en": {"n": "Phoenix feather", "d": "A shiny feather someone insists came from the school bird, the phoenix. Nobody has actually seen one yet.", "h": "In front of the building where school decisions are made"}, "h": "학교 일을 정하는 큰 건물 앞"},
-  {"id": "shieldbadge", "icon": "🛡️", "n": "신뢰의 방패 배지", "d": "방패, 배, 로켓, 우주선이 겹친 새 심벌 배지.", "at": {"near": "^산학협동관 2동"}, "en": {"n": "Shield of Trust badge", "d": "A badge of the new symbol layering a shield, ship, rocket and spacecraft.", "h": "Near the building where industry and school join hands"}, "h": "산업과 학교가 손잡은 건물 근처"},
-  {"id": "gayairon", "icon": "⚙️", "n": "가야 철 조각", "d": "심벌에 담긴 가야 철 문화를 떠올리게 하는 작은 쇳조각. 공대 실험실 근처에서 반짝인다.", "at": {"near": "^공대 1호관"}, "en": {"n": "Gaya iron piece", "d": "A small iron piece recalling the Gaya iron culture in the school symbol. It glints near the engineering labs.", "h": "Around the first engineering building"}, "h": "첫 번째 공대 건물 언저리"},
-  {"id": "rocket", "icon": "🚀", "n": "우주항공 로켓 모형", "d": "2025년 사천에 연 우주항공 캠퍼스를 기념하는 작은 로켓.", "at": {"near": "해양플랜트실험동"}, "en": {"n": "Aerospace rocket model", "d": "A tiny rocket celebrating the aerospace campus opened in Sacheon in 2025.", "h": "Beside the big lab that tests offshore equipment"}, "h": "바다 설비를 시험하는 큰 실험동 곁"},
-  {"id": "artifactcard", "icon": "🏺", "n": "박물관 유물 카드", "d": "도서관 1층 박물관 유물 1만 1천여 점 가운데 하나를 그린 카드. 공부하다 막히면 내려가 보자.", "at": {"near": "^창원대학교 중앙도서관$"}, "en": {"n": "Museum artifact card", "d": "A card showing one of the museum's 11,000 plus artifacts on the library's first floor. Stuck studying? Go downstairs.", "h": "A building with books upstairs and artifacts downstairs"}, "h": "책 위층, 유물 아래층인 건물"},
-  {"id": "ktxticket", "icon": "🚄", "n": "창원중앙역 KTX 표", "d": "캠퍼스 남동쪽 끝에서 걸어갈 수 있는 역의 승차권. 집에 가는 길이 짧다.", "at": {"poi": "^창원중앙역$"}, "en": {"n": "Changwon Jungang KTX ticket", "d": "A ticket from the station within walking distance of campus's southeast corner. The trip home starts close by.", "h": "The station by campus where the bullet train stops"}, "h": "고속열차가 서는 캠퍼스 옆 역"},
-  {"id": "destinyband", "icon": "🎟️", "n": "필연 손목띠", "d": "주제가 필연이던 봉림대동제 손목띠. 여기서 만난 사람은 우연이 아닐지도.", "at": {"spot": "field"}, "en": {"n": "Destiny wristband", "d": "A wristband from the Bongnim Festival themed Destiny. Maybe the people you met there weren't by chance.", "h": "The field where the autumn festival stage goes up"}, "h": "가을 축제 무대가 서는 운동장"},
-  {"id": "pondpostcard", "icon": "🖼️", "n": "청운지 산 그림자 엽서", "d": "바람 없는 날 물에 비친 정병산을 담은 엽서.", "at": {"area": "^청운지$"}, "en": {"n": "Cheongunji reflection postcard", "d": "A postcard of Jeongbyeongsan reflected in the still water.", "h": "The pond that holds the mountain's reflection"}, "h": "산 그림자가 비치는 연못"},
-  {"id": "trailstamp", "icon": "🔖", "n": "둘레길 스탬프", "d": "산자락 정자 앞에서 찍은 창원 둘레길 스탬프. 모으다 보면 주말이 산에서 끝난다.", "at": {"poi": "월유정정자스탬프"}, "en": {"n": "Trail stamp", "d": "A Changwon trail stamp from the pavilion on the mountainside. Collect enough and your weekends end up on the mountain.", "h": "The stamp spot by a pavilion at the mountain's foot"}, "h": "산자락 정자 앞 도장 찍는 곳"},
-  {"id": "nubijabell", "icon": "🚲", "n": "누비자 자전거 벨", "d": "학교 앞 공영 자전거 정류장에서 떨어진 벨. 반듯한 창원 길은 자전거 타기 좋다.", "at": {"poi": "누비자"}, "en": {"n": "Nubija bike bell", "d": "Dropped at the public bike station in front of school. Changwon's straight streets are made for cycling.", "h": "Where the public bikes stand in a row"}, "h": "공영 자전거가 줄지어 선 곳"},
+  {
+   "id": "camellia",
+   "icon": "🌺",
+   "n": "붉은 동백꽃",
+   "d": "겨울에도 피는 학교 꽃. 시험 기간에 하나 챙기면 왠지 든든하다.",
+   "at": {
+    "near": "^동백관$"
+   },
+   "en": {
+    "n": "Red camellia",
+    "d": "The school flower that blooms even in winter. Somehow reassuring to carry during exams.",
+    "h": "Beside the building named after a winter flower"
+   },
+   "h": "겨울 꽃 이름을 단 건물 곁"
+  },
+  {
+   "id": "phoenix",
+   "icon": "🪶",
+   "n": "봉황 깃털",
+   "d": "학교 새 봉황의 깃털이라고 우기는 반짝이는 깃털. 실제 봉황을 본 사람은 아직 없다.",
+   "at": {
+    "near": "^대학본부$"
+   },
+   "en": {
+    "n": "Phoenix feather",
+    "d": "A shiny feather someone insists came from the school bird, the phoenix. Nobody has actually seen one yet.",
+    "h": "In front of the building where school decisions are made"
+   },
+   "h": "학교 일을 정하는 큰 건물 앞"
+  },
+  {
+   "id": "shieldbadge",
+   "icon": "🛡️",
+   "n": "신뢰의 방패 배지",
+   "d": "방패, 배, 로켓, 우주선이 겹친 새 심벌 배지.",
+   "at": {
+    "near": "^산학협동관 2동"
+   },
+   "en": {
+    "n": "Shield of Trust badge",
+    "d": "A badge of the new symbol layering a shield, ship, rocket and spacecraft.",
+    "h": "Near the building where industry and school join hands"
+   },
+   "h": "산업과 학교가 손잡은 건물 근처"
+  },
+  {
+   "id": "gayairon",
+   "icon": "⚙️",
+   "n": "가야 철 조각",
+   "d": "심벌에 담긴 가야 철 문화를 떠올리게 하는 작은 쇳조각. 공대 실험실 근처에서 반짝인다.",
+   "at": {
+    "near": "^공대 1호관"
+   },
+   "en": {
+    "n": "Gaya iron piece",
+    "d": "A small iron piece recalling the Gaya iron culture in the school symbol. It glints near the engineering labs.",
+    "h": "Around the first engineering building"
+   },
+   "h": "첫 번째 공대 건물 언저리"
+  },
+  {
+   "id": "rocket",
+   "icon": "🚀",
+   "n": "우주항공 로켓 모형",
+   "d": "2025년 사천에 연 우주항공 캠퍼스를 기념하는 작은 로켓.",
+   "at": {
+    "near": "해양플랜트실험동"
+   },
+   "en": {
+    "n": "Aerospace rocket model",
+    "d": "A tiny rocket celebrating the aerospace campus opened in Sacheon in 2025.",
+    "h": "Beside the big lab that tests offshore equipment"
+   },
+   "h": "바다 설비를 시험하는 큰 실험동 곁"
+  },
+  {
+   "id": "artifactcard",
+   "icon": "🏺",
+   "n": "박물관 유물 카드",
+   "d": "도서관 1층 박물관 유물 1만 1천여 점 가운데 하나를 그린 카드. 공부하다 막히면 내려가 보자.",
+   "at": {
+    "near": "^창원대학교 중앙도서관$"
+   },
+   "en": {
+    "n": "Museum artifact card",
+    "d": "A card showing one of the museum's 11,000 plus artifacts on the library's first floor. Stuck studying? Go downstairs.",
+    "h": "A building with books upstairs and artifacts downstairs"
+   },
+   "h": "책 위층, 유물 아래층인 건물"
+  },
+  {
+   "id": "ktxticket",
+   "icon": "🚄",
+   "n": "창원중앙역 KTX 표",
+   "d": "캠퍼스 남동쪽 끝에서 걸어갈 수 있는 역의 승차권. 집에 가는 길이 짧다.",
+   "at": {
+    "poi": "^창원중앙역$"
+   },
+   "en": {
+    "n": "Changwon Jungang KTX ticket",
+    "d": "A ticket from the station within walking distance of campus's southeast corner. The trip home starts close by.",
+    "h": "The station by campus where the bullet train stops"
+   },
+   "h": "고속열차가 서는 캠퍼스 옆 역"
+  },
+  {
+   "id": "destinyband",
+   "icon": "🎟️",
+   "n": "필연 손목띠",
+   "d": "주제가 필연이던 봉림대동제 손목띠. 여기서 만난 사람은 우연이 아닐지도.",
+   "at": {
+    "spot": "field"
+   },
+   "en": {
+    "n": "Destiny wristband",
+    "d": "A wristband from the Bongnim Festival themed Destiny. Maybe the people you met there weren't by chance.",
+    "h": "The field where the autumn festival stage goes up"
+   },
+   "h": "가을 축제 무대가 서는 운동장"
+  },
+  {
+   "id": "pondpostcard",
+   "icon": "🖼️",
+   "n": "청운지 산 그림자 엽서",
+   "d": "바람 없는 날 물에 비친 정병산을 담은 엽서.",
+   "at": {
+    "area": "^청운지$"
+   },
+   "en": {
+    "n": "Cheongunji reflection postcard",
+    "d": "A postcard of Jeongbyeongsan reflected in the still water.",
+    "h": "The pond that holds the mountain's reflection"
+   },
+   "h": "산 그림자가 비치는 연못"
+  },
+  {
+   "id": "trailstamp",
+   "icon": "🔖",
+   "n": "둘레길 스탬프",
+   "d": "산자락 정자 앞에서 찍은 창원 둘레길 스탬프. 모으다 보면 주말이 산에서 끝난다.",
+   "at": {
+    "poi": "월유정정자스탬프"
+   },
+   "en": {
+    "n": "Trail stamp",
+    "d": "A Changwon trail stamp from the pavilion on the mountainside. Collect enough and your weekends end up on the mountain.",
+    "h": "The stamp spot by a pavilion at the mountain's foot"
+   },
+   "h": "산자락 정자 앞 도장 찍는 곳"
+  },
+  {
+   "id": "nubijabell",
+   "icon": "🚲",
+   "n": "누비자 자전거 벨",
+   "d": "학교 앞 공영 자전거 정류장에서 떨어진 벨. 반듯한 창원 길은 자전거 타기 좋다.",
+   "at": {
+    "poi": "누비자"
+   },
+   "en": {
+    "n": "Nubija bike bell",
+    "d": "Dropped at the public bike station in front of school. Changwon's straight streets are made for cycling.",
+    "h": "Where the public bikes stand in a row"
+   },
+   "h": "공영 자전거가 줄지어 선 곳"
+  },
   {
    "id": "prototypechecklist",
    "icon": "📋",
@@ -248,9 +580,15 @@
      "A senior said carrying one during exams feels reassuring, so I'm looking.",
      "School symbols are hidden all over campus, like phoenix feathers and the Shield of Trust. Let's find them together."
     ],
-    "after": ["Found all the symbols? I'm still not sure the phoenix feather is real.", "Come back in winter. When the camellias bloom by Dongbaek Hall, I find the strength to get through finals."]
+    "after": [
+     "Found all the symbols? I'm still not sure the phoenix feather is real.",
+     "Come back in winter. When the camellias bloom by Dongbaek Hall, I find the strength to get through finals."
+    ]
    },
-   "after": ["상징 다 찾았어요? 저는 아직 봉황 깃털이 진짜인지 고민 중이에요.", "겨울에 다시 와요. 동백관 앞 동백이 피면 저도 기말 버틸 힘이 생겨요."]
+   "after": [
+    "상징 다 찾았어요? 저는 아직 봉황 깃털이 진짜인지 고민 중이에요.",
+    "겨울에 다시 와요. 동백관 앞 동백이 피면 저도 기말 버틸 힘이 생겨요."
+   ]
   },
   {
    "id": "destinysenior",
@@ -301,9 +639,15 @@
      "In the Goryeo era it was called Jeondansan. From the ridge you see the whole grid-shaped city.",
      "On clear days you can see Junam Reservoir. If your studying gets stuck, climb up once."
     ],
-    "after": ["Did you reach the foot of the mountain? Climb a bit farther and the city spreads out like a go board.", "Come during autumn foliage and the buildings almost vanish into the mountain's colors. That's pretty too."]
+    "after": [
+     "Did you reach the foot of the mountain? Climb a bit farther and the city spreads out like a go board.",
+     "Come during autumn foliage and the buildings almost vanish into the mountain's colors. That's pretty too."
+    ]
    },
-   "after": ["산자락까지 갔다 왔어요? 거기서 조금만 더 오르면 시가지가 바둑판처럼 펼쳐져요.", "가을 단풍 들 때 오면 학교 건물이 산 색에 묻혀 버려요. 그게 또 예뻐요."]
+   "after": [
+    "산자락까지 갔다 왔어요? 거기서 조금만 더 오르면 시가지가 바둑판처럼 펼쳐져요.",
+    "가을 단풍 들 때 오면 학교 건물이 산 색에 묻혀 버려요. 그게 또 예뻐요."
+   ]
   },
   {
    "id": "museumhelper",
@@ -330,9 +674,15 @@
      "The school itself moved here from Gapo-dong, Masan, in 1983, and it's changed names many times.",
      "I dropped an artifact card. Take it if you see it."
     ],
-    "after": ["If you walked all the way to Bongnim Hall, you've followed the school's whole move.", "Drop by the museum again after exams. Grades look small next to artifacts."]
+    "after": [
+     "If you walked all the way to Bongnim Hall, you've followed the school's whole move.",
+     "Drop by the museum again after exams. Grades look small next to artifacts."
+    ]
    },
-   "after": ["봉림관까지 걸어왔으면 학교 이사 길을 다 따라온 거예요.", "시험 끝나면 박물관에 한 번 더 들러요. 유물 앞에선 학점 걱정이 작아 보이거든요."]
+   "after": [
+    "봉림관까지 걸어왔으면 학교 이사 길을 다 따라온 거예요.",
+    "시험 끝나면 박물관에 한 번 더 들러요. 유물 앞에선 학점 걱정이 작아 보이거든요."
+   ]
   },
   {
    "id": "bongnimregular",
@@ -380,9 +730,15 @@
      "Let's check the mechanical, electrical and measurement records one at a time.",
      "No need to enter the labs. Collect the checklists outside the buildings!"
     ],
-    "after": ["Got the whole checklist? Thanks to you, our robot finally drives straight.", "After the presentation we'll take a photo with the prototype outside the industry hall. Join us."]
+    "after": [
+     "Got the whole checklist? Thanks to you, our robot finally drives straight.",
+     "After the presentation we'll take a photo with the prototype outside the industry hall. Join us."
+    ]
    },
-   "after": ["점검표 다 모았어요? 덕분에 우리 로봇이 드디어 똑바로 가요.", "발표 끝나면 산학협동관 앞에서 시제품이랑 사진 찍을 거예요. 같이 찍어요."]
+   "after": [
+    "점검표 다 모았어요? 덕분에 우리 로봇이 드디어 똑바로 가요.",
+    "발표 끝나면 산학협동관 앞에서 시제품이랑 사진 찍을 거예요. 같이 찍어요."
+   ]
   }
  ],
  "clubs": [
